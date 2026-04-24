@@ -1,0 +1,2119 @@
+[
+  {
+    "id": 0,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "稻妻的夏日祭将近，社奉行来信邀请我参加夏日祭典。",
+    "bgm": "bgm_1"
+  },
+  {
+    "id": 1,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "这次，只有我独自一人踏上了前往稻妻的旅途。"
+  },
+  {
+    "id": 2,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "走到稻妻主城前，远远的看见两个熟悉的身影，她们似乎早已在此等候。"
+  },
+  {
+    "id": 3,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "旅行者，这里这里，我就知道你会来的！",
+    "voice": "xiaogong_3"
+  },
+  {
+    "id": 4,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "旅行者，一路辛苦了。奉家兄之命，特来迎接。夏日祭典在即，您能应邀前来，社奉行不胜荣幸。",
+    "voice": "linghua_4"
+  },
+  {
+    "id": 5,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "没有没有，我也很想来玩，好久没见大家了。"
+  },
+  {
+    "id": 6,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "太好啦！平时看你总是四处奔波，好不容易见一面，不如...祭典前这几天来帮我一起做烟花吧？",
+    "voice": "xiaogong_6"
+  },
+  {
+    "id": 7,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "要我帮忙做烟花吗？",
+    "choices": [
+      {
+        "text": "好啊，正愁没事做呢。",
+        "next": 8
+      },
+      {
+        "text": "可是我很笨手笨脚的哦？",
+        "next": 9
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "嘿嘿，那可就说定了！有你在旁边，我感觉能想出超级多好点子哦！",
+    "next": 10,
+    "voice": "xiaogong_8"
+  },
+  {
+    "id": 9,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "没事啦，我会手把手教你的......呃，我是说，有我在旁边指导肯定没问题的！",
+    "next": 10,
+    "voice": "xiaogong_9"
+  },
+  {
+    "id": 10,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "咳咳......旅行者，社奉行已经为您在城中安排了上好的旅店。您一路劳顿，不如先去客房歇息？",
+    "voice": "linghua_10"
+  },
+  {
+    "id": 11,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui3",
+    "right_cg": "linghua1",
+    "text": "诶？住旅店？",
+    "voice": "xiaogong_11"
+  },
+  {
+    "id": 12,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "可是......旅行者来稻妻，如果没地方住，也可以住我家客房的呀...",
+    "voice": "xiaogong_12"
+  },
+  {
+    "id": 13,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "而、而且！做烟花本来就会忙到很晚，住我家不是更方便嘛！你、你说对不对？",
+    "voice": "xiaogong_13"
+  },
+  {
+    "id": 14,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "其实旅店我也早有打点，虽然稍微清净些...",
+    "next": 2007,
+    "voice": "linghua_14"
+  },
+  {
+    "id": 15,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "text": "（要选择住在哪里呢？）",
+    "choices": [
+      {
+        "text": "听宵宫的，去她家住客房吧。",
+        "next": 20
+      },
+      {
+        "text": "绫华都安排好了，还是去旅店吧。",
+        "next": 100
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "好耶！那我们走吧！老爹看到你一定也会很高兴的！",
+    "voice": "xiaogong_20"
+  },
+  {
+    "id": 21,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "......既然如此，那我过两日再去寻您。请好好休息。",
+    "voice": "linghua_21"
+  },
+  {
+    "id": 22,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "left_cg": "lihui2",
+    "text": "就这样，你跟着宵宫来到了长野原烟花店。夜幕初降，宵宫一路上难掩开心，叽叽喳喳地说着最近的趣事。"
+  },
+  {
+    "id": 23,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "left_cg": "lihui2",
+    "text": "因为太激动，你甚至能感觉到她带路时忍不住牵起你的手，指尖传递着些许温热的触感。"
+  },
+  {
+    "id": 24,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "老爹！我回来啦！顺便带了个超棒的帮手回来哦！",
+    "voice": "xiaogong_24"
+  },
+  {
+    "id": 25,
+    "bg": "beijin1",
+    "speaker": "长野原 龙之介",
+    "right_cg": "fuqin1",
+    "left_cg": "lihui2",
+    "text": "哦哦！这不是旅行者嘛！大将可是成天把你挂在嘴边啊，赶紧进来歇着吧，哈哈。"
+  },
+  {
+    "id": 26,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "right_cg": "fuqin1",
+    "text": "老爹！什么成天挂在嘴边呀，你不要乱说！",
+    "voice": "xiaogong_26"
+  },
+  {
+    "id": 27,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "right_cg": "fuqin1",
+    "text": "好啦好啦，房间已经收拾好了。一路坐船过来肯定累坏了吧，快去休息吧！",
+    "voice": "xiaogong_27"
+  },
+  {
+    "id": 28,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "深夜，窗外的街道静悄悄的。",
+    "bgm": "bgm_3"
+  },
+  {
+    "id": 29,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "往常这个时候，总还在这片大陆的某处忙碌着，现在一个人静静地躺在客房里，一时间竟然有些睡不着。"
+  },
+  {
+    "id": 30,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "text": "（周游列国寻找血亲，每次停靠，最终却又要为了下个目标启程......）"
+  },
+  {
+    "id": 31,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "text": "（世间之大，却感觉没有一处完全属于自己的归属。出去散散心吧。）"
+  },
+  {
+    "id": 32,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你披上外衣走到院子里，却发现庭院深处的工坊竟然还亮着灯光。",
+    "next": 2013
+  },
+  {
+    "id": 33,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "（夜已深了，要不要过去和她打个招呼呢？）",
+    "choices": [
+      {
+        "text": "去看看她在做什么。",
+        "next": 34
+      },
+      {
+        "text": "算了，不打扰她了，自己在这坐会就回去。",
+        "next": 80
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你放轻脚步走了过去。推开半掩的门，只见宵宫正聚精会神地摆弄着一沓做着特殊记号的配方纸图。",
+    "set_flag": "night_talk"
+  },
+  {
+    "id": 35,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "宵宫，在忙什么呢？这么晚还不睡？"
+  },
+  {
+    "id": 36,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui3",
+    "text": "呜哇——！",
+    "voice": "xiaogong_36"
+  },
+  {
+    "id": 37,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "text": "旅、旅行者！？你走路怎么没有声音的呀，吓死我了！",
+    "voice": "xiaogong_37"
+  },
+  {
+    "id": 38,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "text": "（眼疾手快地把其中一张画着奇怪花纹而且写着你名字的配方纸藏到了身后）"
+  },
+  {
+    "id": 39,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui4",
+    "text": "抱歉抱歉，我只是睡不着，出来透透气。"
+  },
+  {
+    "id": 40,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "原来是睡不着啊。第一次住在别人家，换了环境不习惯也是正常的啦。",
+    "voice": "xiaogong_40"
+  },
+  {
+    "id": 41,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "那，既然都没有睡意，要不要陪我稍微聊聊天？",
+    "voice": "xiaogong_41"
+  },
+  {
+    "id": 42,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui2",
+    "text": "（你坐到她的身旁，看着桌上满是为了夏日祭准备的纸筒和火药材料。）"
+  },
+  {
+    "id": 43,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "text": "其实，只是突然觉得自己像是一只旅鸟，每到一个地方，总能受到热情的招待，但明天又要奔赴远方去追寻血亲的线索..."
+  },
+  {
+    "id": 44,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "嗯...旅鸟吗。确实是很辛苦的旅程呢。",
+    "voice": "xiaogong_44"
+  },
+  {
+    "id": 45,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "但是哦，在我们稻妻，烟花飞得再高再远，也会有人记得它绽放的样子呀。",
+    "voice": "xiaogong_45"
+  },
+  {
+    "id": 46,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "你的旅程也是一样的。虽然你又要去很远的地方，但你在这个国度留下的痕迹，大家都会帮你好好珍藏的。",
+    "voice": "xiaogong_46"
+  },
+  {
+    "id": 47,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "所以不要觉得没有归属感啦。只要你想看烟花了，长野原烟花店的大门随时为你敞开！这也是我们店的规矩哦。",
+    "voice": "xiaogong_47"
+  },
+  {
+    "id": 48,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui2",
+    "text": "（看着她明亮如初焰的眼眸，心中那莫名的孤独感奇异般地被驱散了许多。）"
+  },
+  {
+    "id": 49,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui2",
+    "text": "谢谢你，宵宫。"
+  },
+  {
+    "id": 50,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "text": "嘿嘿，不用那么客气。好了，赶紧回去睡吧，明天可是要在工坊给我打下手的哦！",
+    "voice": "xiaogong_50"
+  },
+  {
+    "id": 51,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "一夜好眠。第二天一早...",
+    "next": 60
+  },
+  {
+    "id": 60,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "早上好呀！快去洗把脸准备开工吧——今天要把夏日祭重头戏的材料都处理好哦！",
+    "voice": "xiaogong_60"
+  },
+  {
+    "id": 61,
+    "bg": "beijin7",
+    "speaker": "长野原 龙之介",
+    "right_cg": "fuqin1",
+    "left_cg": "lihui2",
+    "text": "哦，年轻人精神不错嘛！对了，这屋后堆了一大堆要搬的材料，大将又在前面捣鼓配方......"
+  },
+  {
+    "id": 62,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "text": "（这真是一项大工程......那么，我该去帮谁呢？）",
+    "choices": [
+      {
+        "text": "去前面帮宵宫捣鼓烟花配方。",
+        "next": 63
+      },
+      {
+        "text": "去屋后帮龙之介老爹搬运材料。",
+        "next": 90
+      }
+    ],
+    "bgm": "bgm_1"
+  },
+  {
+    "id": 63,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "你走上前，跟宵宫一起处理起零碎繁杂的细活儿。"
+  },
+  {
+    "id": 64,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "把这个红色的粉末顺着引线倒两杯，对对，手要稳一点哦！这可是关键的颜色呢。",
+    "voice": "xiaogong_64"
+  },
+  {
+    "id": 65,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "left_cg": "lihui2",
+    "text": "在宵宫的手把手指导下，一个上午不知不觉就过去了，你对烟花制作的了解也加深了许多。",
+    "next": 150
+  },
+  {
+    "id": 80,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "还是不打扰她了，早点休息吧。",
+    "next": 81
+  },
+  {
+    "id": 81,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "你在院子里坐了一会儿，伴着清冷的夜风，脑海中回忆起过往的旅途和不知所踪的血亲，独自回到了客房。",
+    "next": 82
+  },
+  {
+    "id": 82,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "第二天一早...",
+    "next": 60
+  },
+  {
+    "id": 90,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "你走到屋后，挽起袖子，帮着龙之介熟练地搬运着一捆又一捆的纸卷和火药筒。"
+  },
+  {
+    "id": 91,
+    "bg": "beijin7",
+    "speaker": "长野原 龙之介",
+    "right_cg": "fuqin1",
+    "text": "哎呀呀，真是谢谢你了，旅行者。有你在，我这把老骨头省了不少力气。"
+  },
+  {
+    "id": 92,
+    "bg": "beijin7",
+    "speaker": "长野原 龙之介",
+    "right_cg": "fuqin1",
+    "text": "你看大将那丫头哦，最近几天就像打了鸡血一样。成天神神秘秘地躲着我自己画配方，连夏日祭的工作都差点忘了交接。"
+  },
+  {
+    "id": 93,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "right_cg": "fuqin1",
+    "text": "（画配方...是昨晚那种写了名字的配方纸么？）"
+  },
+  {
+    "id": 94,
+    "bg": "beijin7",
+    "speaker": "长野原 龙之介",
+    "right_cg": "fuqin1",
+    "text": "那孩子虽然每天笑嘻嘻的跟谁都亲，但我这老爹能看出来，她心里其实一直装着一件事...或者是某个人吧？哈哈哈。"
+  },
+  {
+    "id": 95,
+    "bg": "beijin7",
+    "speaker": "长野原 龙之介",
+    "right_cg": "fuqin1",
+    "text": "旅行者啊，你是个了不起的好孩子。如果不介意的话，以后也能多来看看她、帮衬帮衬大将那就最好不过了。",
+    "set_flag": "father_talk"
+  },
+  {
+    "id": 96,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "right_cg": "fuqin1",
+    "text": "（老爹语重心长的话里似乎有着某种托付的意味。你若有所思地点了点头。）"
+  },
+  {
+    "id": 97,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "一上午的时间在老爹爽朗的笑声中很快就过去了。",
+    "next": 150
+  },
+  {
+    "id": 100,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "既然绫华安排妥当了，那且去旅店叨扰一晚吧。也免得打扰工坊休息。",
+    "bgm": "bgm_2"
+  },
+  {
+    "id": 101,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "如此甚好。宵宫小姐，那我们就先告辞了。",
+    "voice": "linghua_101"
+  },
+  {
+    "id": 102,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui3",
+    "right_cg": "linghua1",
+    "text": "啊......没、没事！住在旅店确实更舒服嘛。那明天的摊位我可能要自己......",
+    "voice": "xiaogong_102"
+  },
+  {
+    "id": 103,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "放心吧宵宫，明天一早我会和旅行者一起过来帮忙的。",
+    "voice": "linghua_103"
+  },
+  {
+    "id": 104,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "诶？真的吗？太好了！那我明早就在工坊等你们啦！",
+    "voice": "xiaogong_104"
+  },
+  {
+    "id": 105,
+    "bg": "beijin6",
+    "speaker": "旁白",
+    "left_cg": "",
+    "right_cg": "",
+    "text": "夜深了。旅店的床铺柔软舒适，窗外的月光宁静而祥和。"
+  },
+  {
+    "id": 106,
+    "bg": "beijin6",
+    "speaker": "旁白",
+    "text": "没有平日里冒险的警惕，耳根子倒清净了些。只是闭上眼，那份属于游子的孤独感依然挥之不去。"
+  },
+  {
+    "id": 107,
+    "bg": "beijin6",
+    "speaker": "{player}",
+    "text": "不知为何，脑海里总浮现出傍晚宵宫略带失落地挥手的模样。"
+  },
+  {
+    "id": 108,
+    "bg": "beijin6",
+    "speaker": "{player}",
+    "text": "还是早些休息吧，明天还得早起去工坊帮忙。"
+  },
+  {
+    "id": 109,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "次日清晨，你与绫华一同来到了长野原工坊。"
+  },
+  {
+    "id": 110,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "啊！旅行者，绫华，你们来了！刚刚还在整理这些烟花筒呢，正担心搬不完。",
+    "voice": "xiaogong_110"
+  },
+  {
+    "id": 111,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "能帮上忙就好。恰好这边的准备也快接近尾声了，对了，今晚就是夏日祭......不如我们三人一同游览如何？",
+    "voice": "linghua_111"
+  },
+  {
+    "id": 112,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "诶？三人一起吗？我还以为你们想单独去逛逛呢！",
+    "voice": "xiaogong_112"
+  },
+  {
+    "id": 113,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "祭典本就是人多才热闹不是吗？更何况这也是难得相聚的机会。",
+    "voice": "linghua_113"
+  },
+  {
+    "id": 114,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "我觉得绫华的提议不错！就这么定了吧！"
+  },
+  {
+    "id": 115,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "嘿嘿，那我也期待晚上的祭典啦！",
+    "next": 305,
+    "voice": "xiaogong_115"
+  },
+  {
+    "id": 150,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "旅行者！宵宫！啊......看到两位这么有活力，稍稍让我安心了些。",
+    "bgm": "bgm_2",
+    "voice": "linghua_150"
+  },
+  {
+    "id": 151,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "哎呀？竟然是绫华，今天社奉行的工作不忙吗？怎么到这边来了。",
+    "voice": "xiaogong_151"
+  },
+  {
+    "id": 152,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "其实刚好公事告一段落。想着夏日祭祭典将近，大家都在忙碌，我也想着来看望一下......顺便...",
+    "voice": "linghua_152"
+  },
+  {
+    "id": 153,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "旅行者，若是晚上得了空闲，不知是否愿意与我同游祭典？当然，宵宫也可以一起哦！",
+    "voice": "xiaogong_153"
+  },
+  {
+    "id": 154,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "诶！？",
+    "voice": "xiaogong_154"
+  },
+  {
+    "id": 155,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "那个......其实......晚上本来我也，嗯，没、没事。",
+    "voice": "xiaogong_155"
+  },
+  {
+    "id": 156,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "（绫华似乎有所特指，但旁边的宵宫眼神里明显闪过一丝失落，虽然很快就被她掩饰下去了。）",
+    "choices": [
+      {
+        "text": "（婉拒绫华）晚上我已经和宵宫约好了。",
+        "next": 157
+      },
+      {
+        "text": "（答应绫华）那晚上就有劳绫华带路了。",
+        "next": 300
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "抱歉，绫华。今晚我已经和宵宫约好了一起逛祭典了。"
+  },
+  {
+    "id": 158,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "原来如此...看来是我唐突了。既然两位早有约定，那祝你们今晚玩得尽兴。",
+    "voice": "linghua_158"
+  },
+  {
+    "id": 159,
+    "bg": "beijin7",
+    "speaker": "旁白",
+    "text": "绫华微微欠身，礼貌地转身离开。虽然表情依旧温和，但背影似乎带着一丝落寞。"
+  },
+  {
+    "id": 160,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "嗯......绫华她......没什么。",
+    "bgm": "bgm_1",
+    "voice": "xiaogong_160"
+  },
+  {
+    "id": 161,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "咳嗯，那刚好手头的工作也弄得差不多了。走吧走吧，祭典马上就要开始啦！",
+    "next": 162,
+    "voice": "xiaogong_161"
+  },
+  {
+    "id": 162,
+    "bg": "cg1",
+    "speaker": "旁白",
+    "text": "夜色降临，稻妻城的夏日祭典正如火如荼地进行着。喧闹的街道上张灯结彩，人声鼎沸。"
+  },
+  {
+    "id": 163,
+    "bg": "cg1",
+    "speaker": "长野原 宵宫",
+    "text": "旅行者快看！那边的摊位有卖苹果糖诶！我们去买两个吧！",
+    "next": 1631,
+    "voice": "xiaogong_163"
+  },
+  {
+    "id": 164,
+    "bg": "cg6",
+    "speaker": "旁白",
+    "text": "她塞了一个苹果糖在你手里，随后转过身，咬了一口自己手里的糖，回眸向你露出灿烂的笑容。"
+  },
+  {
+    "id": 165,
+    "bg": "cg6",
+    "speaker": "长野原 宵宫",
+    "text": "好甜！祭典上的苹果糖果然是最好吃的！你也快尝尝！",
+    "next": 400,
+    "voice": "xiaogong_165"
+  },
+  {
+    "id": 166,
+    "bg": "cg2",
+    "speaker": "旁白",
+    "text": "两人一路闲逛，来到了绘马架前。宵宫认真地写下了一段话，挂在架子上。"
+  },
+  {
+    "id": 167,
+    "bg": "cg2",
+    "speaker": "长野原 宵宫",
+    "text": "嘘——愿望可是要保密的哦，说出来就不灵了。",
+    "next": 1671,
+    "voice": "xiaogong_167"
+  },
+  {
+    "id": 168,
+    "bg": "cg3",
+    "speaker": "旁白",
+    "text": "顺着长街往下走，周围的游人渐少，反倒多了些明面里成双成对的情侣。"
+  },
+  {
+    "id": 169,
+    "bg": "cg3",
+    "speaker": "{player}",
+    "text": "（发现宵宫的眼神正静静地看着远处的灯火与相拥的人群，神情若有所思。）"
+  },
+  {
+    "id": 170,
+    "bg": "cg3",
+    "speaker": "长野原 宵宫",
+    "text": "好啦，时间差不多了！接下来我要带你去一个我的秘密基地！",
+    "next": 171,
+    "voice": "xiaogong_170"
+  },
+  {
+    "id": 171,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "宵宫拉着你一路小跑，远离了主祭典的喧嚣，来到了城外一处地势较高的长野原家专属观景点。"
+  },
+  {
+    "id": 172,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "哼哼，这里可是我精挑细选的最佳位置！等会儿那场为了你特制的烟花，从这里看绝对是最震撼的！",
+    "voice": "xiaogong_172"
+  },
+  {
+    "id": 173,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "我找找看......我特意把它装在一个单独的锦袋里......",
+    "voice": "xiaogong_173"
+  },
+  {
+    "id": 174,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui3",
+    "text": "嗯？",
+    "voice": "xiaogong_174"
+  },
+  {
+    "id": 175,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "text": "咦！？不见了！？",
+    "bgm": "bgm_4",
+    "voice": "xiaogong_175"
+  },
+  {
+    "id": 176,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "text": "完、完蛋了！一定是出门的时候太高兴，只拎了装普通烟花的袋子，把那个特制锦袋落在工坊了！",
+    "voice": "xiaogong_176"
+  },
+  {
+    "id": 177,
+    "bg": "beijin4",
+    "speaker": "{player}",
+    "left_cg": "lihui5",
+    "text": "没关系，那我们现在马上回去拿？"
+  },
+  {
+    "id": 178,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "text": "一来一回太花时间了，怕是会赶不上祭典尾声！你在这里等我，我抄近路跑回去，马上就回来！",
+    "voice": "xiaogong_178"
+  },
+  {
+    "id": 179,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "还没等你答应，宵宫已经像一阵风一样跑向了下山的小道。",
+    "choices": [
+      {
+        "text": "大晚上跑太快有危险，跟着她追去。",
+        "next": 190
+      },
+      {
+        "text": "乖乖在这里等待宵宫回来。",
+        "next": 180
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "远处的祭典燃起了盛大的烟花，五彩斑斓的火光将夜空照得透亮。但你身边的位置，却始终空空荡荡。",
+    "next": 700
+  },
+  {
+    "id": 182,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "你无奈地顺着小道原路返回。在半路上，遇到了急匆匆、满头是汗赶来的宵宫。"
+  },
+  {
+    "id": 183,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui5",
+    "text": "抱歉...因为太着急回去拿，半路上崴了脚，耽误了好一会儿才赶回来......对不起......",
+    "voice": "xiaogong_183"
+  },
+  {
+    "id": 184,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "她手里紧紧攥着那个锦袋。她笑着向你道歉，但眼中难掩深深的失落与遗憾。",
+    "next": 850
+  },
+  {
+    "id": 185,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "错过了最重要的烟花呢......对不起......",
+    "voice": "xiaogong_185"
+  },
+  {
+    "id": 186,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "那抹为了不让你担心而强行扬起的笑意，反倒让人更加心疼。",
+    "ending": "未见的花火，永恒的遗憾",
+    "bgm": "cover_bgm"
+  },
+  {
+    "id": 190,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "大晚上的路不好走，她一个人这么急跑回去太危险了，你毫不犹豫地追了上去。"
+  },
+  {
+    "id": 191,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "你在半山腰追上了她。她因为抄近道绊了一跤正跌坐在地上，怀里却死死抱着那个刚从家里拿出来的锦囊。"
+  },
+  {
+    "id": 192,
+    "bg": "beijin2",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui3",
+    "text": "诶？你怎么跟过来了？",
+    "voice": "xiaogong_192"
+  },
+  {
+    "id": 193,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "text": "我不放心你一个人。拿着，我拉你起来。"
+  },
+  {
+    "id": 194,
+    "bg": "beijin2",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "嗯！只是......崴了一下脚耽误了点功夫，现在应该已经赶不上回观景处看收尾大烟花了......",
+    "next": 500,
+    "voice": "xiaogong_194"
+  },
+  {
+    "id": 195,
+    "bg": "beijin5",
+    "speaker": "旁白",
+    "text": "看她膝盖破了皮，你们索性就在山腰河流边找了片草地坐下。远处的城里正放着压轴烟花，但这清幽的河畔，只有你们两个人。",
+    "next": 900
+  },
+  {
+    "id": 196,
+    "bg": "beijin5",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "没关系！虽然没赶上极佳的观景点，但也无所谓了。在发光之前，它也不过是装着火药的纸筒而已。就在这里放吧！",
+    "voice": "xiaogong_196"
+  },
+  {
+    "id": 197,
+    "bg": "cg4",
+    "speaker": "旁白",
+    "text": "宵宫点燃了手中的仙女棒，在夜色中画出璀璨的光弧。伴随火花，她回过眸，朝着你露出如夏日般明丽的微笑。",
+    "next": 1971
+  },
+  {
+    "id": 198,
+    "bg": "cg5",
+    "speaker": "旁白",
+    "text": "接着，那枚特制烟花被点燃升空。她静静地凝视着夜空中那稍纵即逝的绚烂，神情中带着前所未有的认真。",
+    "next": 1981
+  },
+  {
+    "id": 199,
+    "bg": "cg7",
+    "speaker": "旁白",
+    "text": "烟花散尽，夜空重新恢复了静谧。在那棵古老的树下，宵宫静静地看着远方。",
+    "next": 1991
+  },
+  {
+    "id": 200,
+    "bg": "cg7",
+    "speaker": "长野原 宵宫",
+    "text": "旅行者。以前我总是说，烟花易逝，但人与人的羁绊，会如同回忆一般永恒。",
+    "voice": "xiaogong_200"
+  },
+  {
+    "id": 201,
+    "bg": "cg8",
+    "speaker": "旁白",
+    "text": "她转过头，温柔地注视着你，向你伸出了手。"
+  },
+  {
+    "id": 202,
+    "bg": "cg8",
+    "speaker": "长野原 宵宫",
+    "text": "可是刚才，我突然有了一点自私的念头......我不想只做你旅途中的一束烟花。",
+    "voice": "xiaogong_202"
+  },
+  {
+    "id": 203,
+    "bg": "cg8",
+    "speaker": "长野原 宵宫",
+    "text": "如果你一定要去向远方，可不可以......在你的心里，永远为我留下一片光景？",
+    "voice": "xiaogong_203"
+  },
+  {
+    "id": 204,
+    "bg": "cg8",
+    "speaker": "旁白",
+    "text": "少女炽热而满怀期冀的眼眸，正静静地等待着你的回答。",
+    "choices": [
+      {
+        "text": "我愿意。",
+        "next": 210
+      },
+      {
+        "text": "对不起......",
+        "next": 230
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "condition": true,
+    "req": [
+      "night_talk",
+      "father_talk"
+    ],
+    "pass_next": 220,
+    "fail_next": 230,
+    "text": ""
+  },
+  {
+    "id": 220,
+    "bg": "cg8",
+    "speaker": "{player}",
+    "text": "当然。不仅如此，我还想在我的旅途中，与你一起看更多的风景，经历更多的故事......"
+  },
+  {
+    "id": 221,
+    "bg": "cg8",
+    "speaker": "旁白",
+    "text": "回想起昨夜她留在心底的温暖，还有老爹白天时语重心长的托付，你卸下了包袱，微笑着回握住了她的手。"
+  },
+  {
+    "id": 222,
+    "bg": "cg8",
+    "speaker": "旁白",
+    "text": "夜风依旧清冷，但彼此掌心的温度却清晰地传递了过来。",
+    "ending": "夏夜的花火，永不落幕的羁绊",
+    "bgm": "bgm_5"
+  },
+  {
+    "id": 230,
+    "bg": "cg8",
+    "speaker": "{player}",
+    "text": "对不起，宵宫。我注定是个无法停歇的旅人，我身上背负了太多......"
+  },
+  {
+    "id": 231,
+    "bg": "cg8",
+    "speaker": "旁白",
+    "text": "你脑海中闪过寻找血亲的包袱，以及游离在外无法轻易承诺的孤独。对于没有准备好驻足的旅鸟而言，连回应她的心意都成了一种负罪感。"
+  },
+  {
+    "id": 232,
+    "bg": "cg8",
+    "speaker": "长野原 宵宫",
+    "text": "啊......这样呀。没关系的，我明白......",
+    "voice": "xiaogong_232"
+  },
+  {
+    "id": 233,
+    "bg": "cg8",
+    "speaker": "旁白",
+    "text": "她勉强挤出一个笑容，眼中的光芒却不知不觉黯淡了下去。"
+  },
+  {
+    "id": 234,
+    "bg": "beijin5",
+    "speaker": "旁白",
+    "text": "如同一只旅鸟，在绚烂的枝头短暂驻留，最终还是飞向了无垠的长夜。",
+    "ending": "旅鸟不停驻枝头",
+    "bgm": "cover_bgm"
+  },
+  {
+    "id": 300,
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "那晚上就有劳绫华带路了。不过难得大家都在，宵宫，不如你也一起去逛逛吧！"
+  },
+  {
+    "id": 301,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "诶？！我、我也一起吗？我都打算收拾打烊回自己屋看了......",
+    "voice": "xiaogong_301"
+  },
+  {
+    "id": 302,
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "若是宵宫小姐一同前往，自然是再欢喜不过了。难得在稻妻重逢，人多也更加热闹。",
+    "voice": "linhua_302"
+  },
+  {
+    "id": 303,
+    "bg": "beijin7",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "嘿嘿，既然旅行者和大小姐都这么说，本姑娘就不客气啦！走吧走吧，向着祭典出发！",
+    "next": 305,
+    "voice": "xioagong_303"
+  },
+  {
+    "id": 305,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "夜色渐浓，稻妻城的夏日祭典正如火如荼地进行着。街道上张灯结彩，喧闹非凡。"
+  },
+  {
+    "id": 306,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你们三人并肩漫步在繁华的街头，一个是代表社奉行的白鹭公主，一个是烟花工坊的热情少女，引来了不少路人的目光。"
+  },
+  {
+    "id": 307,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "旅行者快看！那边的摊位有卖团子牛奶和苹果糖！嘿嘿，今天开心，本姑娘请客！",
+    "voice": "xiaogong_307"
+  },
+  {
+    "id": 308,
+    "bg": "beijin1",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "呵呵，宵宫小姐果真还是这么有活力。能够如此尽兴地享受祭典，确实令人开心。",
+    "next": 800,
+    "voice": "linhua_308"
+  },
+  {
+    "id": 309,
+    "bg": "cg1",
+    "speaker": "旁白",
+    "left_cg": "",
+    "right_cg": "",
+    "text": "宵宫兴奋地拉着你们在人潮中穿梭，介绍着每一个有趣的摊铺。一路上充满了欢声笑语。",
+    "next": 600
+  },
+  {
+    "id": 310,
+    "bg": "cg1",
+    "speaker": "{player}",
+    "text": "（看着宵宫一如既往灿烂的笑容，觉得选择大家一起出来玩，果然是个正确的决定。）"
+  },
+  {
+    "id": 311,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "不知不觉，祭典迎来了尾声。绚丽的烟花准时在夜空中猛地绽放，将稻妻的夜空照得如同白昼。"
+  },
+  {
+    "id": 312,
+    "bg": "beijin2",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "真壮观......这便是长野原工坊今年的压轴作吗？能与两位在烟火下相伴，不虚此行。",
+    "voice": "linhua_312"
+  },
+  {
+    "id": 313,
+    "bg": "beijin2",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "嗯！看到大家看得这么开心，这些天熬夜准备的心血也就值得啦！"
+  },
+  {
+    "id": 314,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "你注意到，宵宫的手悄悄摸了摸腰间一个绣着精致花纹的锦袋，但她并没有拿出来，只是默默把它往身后拨了拨。"
+  },
+  {
+    "id": 315,
+    "bg": "beijin2",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "旅行者，绫华大小姐。很高兴今天能和你们一起逛祭典。我们以后，也要一直一直做最好的朋友哦！",
+    "voice": "xiaogong_315"
+  },
+  {
+    "id": 316,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "少女脸上的笑容依旧明媚而纯粹，但在那声不容反驳的“好朋友”背后，似乎有一份未曾宣之于口的心意，随着夜空的烟火一同寂灭。"
+  },
+  {
+    "id": 317,
+    "bg": "beijin5",
+    "speaker": "旁白",
+    "text": "或许，这便是最安稳的结局吧。在这个绚丽的夏夜里，你们拥有了一段没有遗憾、却又略带懵懂的三人行。",
+    "ending": "友人之上，祭典未满",
+    "bgm": "bgm_5"
+  },
+  {
+    "id": 400,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "吃过苹果糖，你们继续在繁华的街道上闲逛。路边传来阵阵喝彩声。",
+    "bgm": "bgm_1"
+  },
+  {
+    "id": 401,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "哇！是那个大叔的捞金鱼摊位，还有卖狐狸面具的！旅行者，你想玩哪个呀？",
+    "next": 402,
+    "voice": "xiaogong_401"
+  },
+  {
+    "id": 402,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "（既然是祭典，就陪她好好玩玩吧。）",
+    "choices": [
+      {
+        "text": "去捞金鱼摊大展身手！",
+        "next": 410
+      },
+      {
+        "text": "去买两个狐狸面具吧。",
+        "next": 420
+      }
+    ]
+  },
+  {
+    "id": 410,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你拉着宵宫来到了捞金鱼的摊位前，拿起了纸网。"
+  },
+  {
+    "id": 411,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "哼哼，这你可就不懂了吧。捞金鱼的纸网很容易破，得用边缘斜着下水才行...哎呀，破了！",
+    "voice": "xiaogong_411"
+  },
+  {
+    "id": 412,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "text": "看我的！"
+  },
+  {
+    "id": 413,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "凭借着游历七国练就的反应力，你眼疾手快，一连捞上了好几条漂亮的红金鱼。"
+  },
+  {
+    "id": 414,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "好厉害！不愧是你！...不过金鱼带着旅行不方便，我们就把它们送给旁边那个一直看着的小孩吧？",
+    "voice": "xiaogong_414"
+  },
+  {
+    "id": 415,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你点点头，看着宵宫微笑着把战利品递给旁边眼巴巴的孩子。",
+    "next": 166
+  },
+  {
+    "id": 420,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你们走到面具摊前，琳琅满目的狐狸面具挂在一排排架子上。"
+  },
+  {
+    "id": 421,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "虽然是哄小孩子的玩意儿，但在祭典上戴着总觉得特别有过节的气氛呢！",
+    "voice": "xiaogong_421"
+  },
+  {
+    "id": 422,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你挑了一个有着红色花纹的白狐面具，顺手轻轻戴在了宵宫头上。"
+  },
+  {
+    "id": 423,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui3",
+    "text": "诶！？怎、怎么样？好看吗？",
+    "voice": "xiaogong_423"
+  },
+  {
+    "id": 424,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui3",
+    "text": "嗯，很适合你。"
+  },
+  {
+    "id": 425,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "text": "嘿嘿，那这个算是旅行者送给我的祭典礼物咯！本姑娘就心怀感激地收下啦！",
+    "next": 166,
+    "voice": "xiaogong_425"
+  },
+  {
+    "id": 500,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "text": "你看看你，膝盖都磕破了还在硬撑。",
+    "bgm": "bgm_3"
+  },
+  {
+    "id": 501,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "text": "（这要怎么处理呢...？）",
+    "choices": [
+      {
+        "text": "用干净的手帕帮她简单包扎。",
+        "next": 510
+      },
+      {
+        "text": "蹲下身，说要背她走。",
+        "next": 520
+      }
+    ]
+  },
+  {
+    "id": 510,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "你从怀里掏出随身携带的手帕，蹲下身，小心翼翼地清理掉伤口周围的泥土，帮她轻轻包扎起来。"
+  },
+  {
+    "id": 511,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "text": "好了，虽然有点简陋，但总算不会再沾上灰尘了。还疼吗？"
+  },
+  {
+    "id": 512,
+    "bg": "beijin2",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "嗯......有点痒痒的。不过，谢谢你啊。",
+    "voice": "xiaogong_512"
+  },
+  {
+    "id": 513,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "平时大大咧咧的女孩子，此刻注视着你低头认真的侧脸，声音变得出奇地轻柔。",
+    "next": 195
+  },
+  {
+    "id": 520,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "你叹了口气，在她面前蹲下身来，拍了拍自己的肩膀。"
+  },
+  {
+    "id": 521,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "text": "上来吧，这荒郊野外的，我背你过去。"
+  },
+  {
+    "id": 522,
+    "bg": "beijin2",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "text": "诶！？不不不不用了！只是一点小擦伤，本姑娘还能走！",
+    "voice": "xiaogong_522"
+  },
+  {
+    "id": 523,
+    "bg": "beijin2",
+    "speaker": "{player}",
+    "left_cg": "lihui4",
+    "text": "别逞强，要是真留下什么后遗症，老爹可是会怪我的。"
+  },
+  {
+    "id": 524,
+    "bg": "beijin2",
+    "speaker": "旁白",
+    "text": "宵宫脸微微一红，最终还是妥协了，乖乖地靠在你背上，把下巴抵在你的肩膀处。",
+    "next": 195
+  },
+  {
+    "id": 600,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "啊，前面有卖刨冰的！还有射击气球的摊位！旅行者，绫华大小姐，我们去玩那个吧！",
+    "bgm": "bgm_1",
+    "voice": "xiaogong_600"
+  },
+  {
+    "id": 601,
+    "bg": "beijin1",
+    "speaker": "神里绫华",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "射击气球吗......我平日里大多练习剑术，这等游艺倒是鲜少接触，恐怕会拖后腿。",
+    "voice": "linhua_601"
+  },
+  {
+    "id": 602,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "（要怎么回应呢？）",
+    "choices": [
+      {
+        "text": "鼓励绫华尝试一下。",
+        "next": 610
+      },
+      {
+        "text": "和宵宫比试一场。",
+        "next": 620
+      }
+    ]
+  },
+  {
+    "id": 610,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "没关系，祭典游戏讲究的就是个乐子。绫华连剑术都那么精湛，眼力肯定没问题的。"
+  },
+  {
+    "id": 611,
+    "bg": "beijin1",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "既然旅行者这么说......那我便献丑一试了。",
+    "voice": "linhua_611"
+  },
+  {
+    "id": 612,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "绫华端起气枪，眼神如握剑般专注。伴随着几声清脆的“啪啪”声，气球应声而破。"
+  },
+  {
+    "id": 613,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "哇！全中！绫华大小姐好厉害！老板，快把那个最大的玩偶拿过来！",
+    "voice": "xiaogong_613"
+  },
+  {
+    "id": 614,
+    "bg": "beijin1",
+    "speaker": "神里绫华",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "呵呵，旅行者，这只玩偶就当作是鼓励的谢礼，送给您吧。",
+    "next": 630,
+    "voice": "linghua_614"
+  },
+  {
+    "id": 620,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "既然绫华不擅长，那宵宫，敢不敢和我比试一场？"
+  },
+  {
+    "id": 621,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "哦？挑战本姑娘？作为弓箭手，我可是占尽优势的哦！输了可别哭鼻子！",
+    "voice": "xiaogong_621"
+  },
+  {
+    "id": 622,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你与宵宫各自拿起气枪。随着绫华的一声“开始”，两人几乎同时扣下扳机，气球纷纷炸裂。"
+  },
+  {
+    "id": 623,
+    "bg": "beijin1",
+    "speaker": "神里绫华",
+    "left_cg": "lihui4",
+    "right_cg": "linghua1",
+    "text": "平......平局。两位的准头都令人叹为观止。",
+    "voice": "linhua_623"
+  },
+  {
+    "id": 624,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "嘿嘿，算你厉害！老板，这两只同样大小的手作玩偶我们要了！一人一个！",
+    "next": 630,
+    "voice": "xiaogong_624"
+  },
+  {
+    "id": 630,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "拿着赢来的战利品，三人的欢声笑语在拥挤的街道上格外清脆。"
+  },
+  {
+    "id": 631,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "你不仅陪绫华品尝了绯樱饼，还和宵宫一起在绘马前留下了祈愿。一切都显得那么融洽。",
+    "next": 310
+  },
+  {
+    "id": 700,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "山坡上的风有些凉。你独自坐在草地上，看着山下繁华的街灯，脑海中尽是宵宫匆匆跑开的背影。",
+    "bgm": "bgm_4"
+  },
+  {
+    "id": 701,
+    "bg": "beijin4",
+    "speaker": "{player}",
+    "text": "（这要等多久呢......）",
+    "choices": [
+      {
+        "text": "凝视夜空，静静等待。",
+        "next": 710
+      },
+      {
+        "text": "闭上眼睛，靠在树上小憩一会儿。",
+        "next": 720
+      }
+    ]
+  },
+  {
+    "id": 710,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "你静静地望着夜空。随着时间的流逝，祭典的方向传来了几声闷响，那是第一批升空的烟花。"
+  },
+  {
+    "id": 711,
+    "bg": "beijin4",
+    "speaker": "{player}",
+    "text": "（已经开始放烟花了吗......可惜她还没回来。）",
+    "next": 730
+  },
+  {
+    "id": 720,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "周围太安静了，你背靠着老树，在夜风的吹拂下竟然有了些许困意。"
+  },
+  {
+    "id": 721,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "直到天空中忽然传来震耳欲聋的爆炸声，才将你猛地从浅睡中惊醒。"
+  },
+  {
+    "id": 722,
+    "bg": "beijin4",
+    "speaker": "{player}",
+    "text": "（已经开始放压轴烟花了吗？看来睡了有一阵子了，她还没赶回来吗？）",
+    "next": 730
+  },
+  {
+    "id": 730,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "盛大的烟火接连不断地照亮了半个夜空，绚丽的光彩映在你的脸上，却无法驱散那份空荡荡的孤寂。"
+  },
+  {
+    "id": 731,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "那场据说“最震撼的特制烟花”，终究还是没能在它该在的地方绽放。"
+  },
+  {
+    "id": 732,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "你站起身拍了拍身上的草屑，开始顺着小道原路返回。",
+    "next": 182
+  },
+  {
+    "id": 800,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "宵宫很快买来了两根苹果糖和两杯团子牛奶。你接过了食物。",
+    "choices": [
+      {
+        "text": "将苹果糖递给绫华。",
+        "next": 810
+      },
+      {
+        "text": "拿起团子牛奶和宵宫“干杯”。",
+        "next": 820
+      }
+    ],
+    "bgm": "bgm_1"
+  },
+  {
+    "id": 810,
+    "bg": "beijin1",
+    "speaker": "神里绫华",
+    "left_cg": "lihui3",
+    "right_cg": "linghua1",
+    "text": "诶？给我的吗......说起来，自从母亲过世后，我已经很久没有在小摊上吃过这种甜食了。谢谢您，旅行者。",
+    "voice": "linhua_810"
+  },
+  {
+    "id": 811,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "太好了！绫华大小姐若是喜欢，本姑娘再去买十根回来！",
+    "next": 309,
+    "voice": "xiaogong_811"
+  },
+  {
+    "id": 820,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "来，祝今年的长野原烟花祭也能顺利举办，干杯！"
+  },
+  {
+    "id": 821,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "right_cg": "linghua1",
+    "text": "干杯！嘿嘿，有你们在，今年的烟火肯定是有史以来最棒的！",
+    "voice": "xiaogong_821"
+  },
+  {
+    "id": 822,
+    "bg": "beijin1",
+    "speaker": "神里绫华",
+    "left_cg": "lihui1",
+    "right_cg": "linghua1",
+    "text": "呵呵，看着你们这么开心，连我也不禁对接下来的烟花充满期待了呢。",
+    "next": 309,
+    "voice": "linhua_822"
+  },
+  {
+    "id": 850,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "晚风吹拂着她凌乱的碎发，汗水打湿了她的鬓角。面对她的自责，你决定......",
+    "choices": [
+      {
+        "text": "掏出手帕，帮她擦去额头的汗水。",
+        "next": 860
+      },
+      {
+        "text": "微笑着安慰她，孩子们安全就好。",
+        "next": 870
+      }
+    ],
+    "bgm": "bgm_3"
+  },
+  {
+    "id": 860,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "你从怀中掏出干练的手帕，上前一步，轻轻拭去她额头上的汗珠。"
+  },
+  {
+    "id": 861,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui4",
+    "text": "诶......唔......谢谢......",
+    "voice": "xiaogong_861"
+  },
+  {
+    "id": 862,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "距离凑得如此之近，让她稍微红了脸。这份无声的体贴，反倒让她的鼻尖微微发酸。",
+    "next": 185
+  },
+  {
+    "id": 870,
+    "bg": "beijin4",
+    "speaker": "{player}",
+    "left_cg": "lihui5",
+    "text": "没关系，烟花错过了明年还有，如果迷路的孩子出了意外，那才是一辈子的遗憾呢。"
+  },
+  {
+    "id": 871,
+    "bg": "beijin4",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "旅行者......你还是和以前一样，总是这么温柔地照顾着所有人。",
+    "voice": "xiaogong_871"
+  },
+  {
+    "id": 872,
+    "bg": "beijin4",
+    "speaker": "旁白",
+    "text": "得到你的谅解，她如释重负地松了一口气，但望向夜空中残留的硝烟，内心依旧有一块无法填补的空洞。",
+    "next": 185
+  },
+  {
+    "id": 900,
+    "bg": "beijin5",
+    "speaker": "旁白",
+    "text": "等待烟火准备的空隙，河畔传来了悠扬的水声。周围宁静得让人忍不住想开口说些什么。",
+    "choices": [
+      {
+        "text": "和她聊聊蒙德自由的晚风。",
+        "next": 910
+      },
+      {
+        "text": "和她聊聊璃月仙家的云海。",
+        "next": 920
+      }
+    ],
+    "bgm": "bgm_5"
+  },
+  {
+    "id": 910,
+    "bg": "beijin5",
+    "speaker": "{player}",
+    "text": "说起来，这里的晚风让我想起了蒙德的摘星崖。那里也是一个非常适合远眺的安静地方......"
+  },
+  {
+    "id": 911,
+    "bg": "beijin5",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "哇！蒙德，风之神的国度对吧！真好啊，是不是那里的空气连闻起来都是甜甜的苹果酒味道？",
+    "voice": "xiaogong_911"
+  },
+  {
+    "id": 912,
+    "bg": "beijin5",
+    "speaker": "旁白",
+    "text": "你向她讲述了风龙废墟的过往与吟游诗人的琴声，她听得入了迷，浅浅的眼波里闪过一丝向往。",
+    "next": 930
+  },
+  {
+    "id": 920,
+    "bg": "beijin5",
+    "speaker": "{player}",
+    "text": "晚上的稻妻山野很清幽，倒是有几分像璃月的绝云间。那里常年云雾缭绕，仿若仙境......"
+  },
+  {
+    "id": 921,
+    "bg": "beijin5",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "绝云间！我知道我知道，老爹偶尔也会提到商船带回来的璃月杂谈。那是仙人们居住的地方吧！",
+    "voice": "xiaogong_921"
+  },
+  {
+    "id": 922,
+    "bg": "beijin5",
+    "speaker": "旁白",
+    "text": "你向她描述了云海之上的群玉阁与繁华的璃月港，她听得入了迷，浅浅的眼波里闪过一丝向往。",
+    "next": 930
+  },
+  {
+    "id": 930,
+    "bg": "beijin5",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "外面的世界那么大......真想和你就这么一直走下去看一看呢。",
+    "voice": "xiaogong_930"
+  },
+  {
+    "id": 931,
+    "bg": "beijin5",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "不过现在，就先看这个吧！我的秘密武器！",
+    "next": 196,
+    "voice": "xiaogong_931"
+  },
+  {
+    "id": 1631,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "排在购买苹果糖的队伍里，宵宫兴奋地探着身子往前面瞧。"
+  },
+  {
+    "id": 1632,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui2",
+    "text": "老板，给我来两个最大最红的！嗯......要多裹一点糖衣哦！",
+    "voice": "xiaogong_1632"
+  },
+  {
+    "id": 1633,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "你对甜食还真是一如既往地没抵抗力啊。"
+  },
+  {
+    "id": 1634,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "嘿嘿，毕竟甜甜的味道就是能让人一下开心起来嘛。好啦，给！",
+    "next": 164,
+    "voice": "xiaogong_1634"
+  },
+  {
+    "id": 1671,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "写完绘马后，你们随着人流继续向前。街道两旁的提灯将不远处的夜色映得微红。"
+  },
+  {
+    "id": 1672,
+    "bg": "beijin1",
+    "speaker": "{player}",
+    "text": "说起来，我还从来没见过宵宫在祭典许愿时不肯大声说出来呢。"
+  },
+  {
+    "id": 1673,
+    "bg": "beijin1",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui3",
+    "text": "哎呀，就算是本姑娘，也是有那么一两个不能让别人——特别是某个人知道的小秘密的嘛！",
+    "voice": "xiaogong_1673"
+  },
+  {
+    "id": 1674,
+    "bg": "beijin1",
+    "speaker": "旁白",
+    "text": "她吐了吐舌头，快步走到了前面。你们渐渐离开了最拥挤的热闹街区。",
+    "next": 168
+  },
+  {
+    "id": 1971,
+    "bg": "cg4",
+    "speaker": "{player}",
+    "text": "这根仙女棒的火花......颜色好像比平时的更丰富？"
+  },
+  {
+    "id": 1972,
+    "bg": "cg4",
+    "speaker": "长野原 宵宫",
+    "text": "嘿嘿，被你发现了！这可是我偷偷改良过好几次的独家配方，不仅颜色更鲜艳，燃烧的时间也更长哦！",
+    "voice": "xiaogong_1972"
+  },
+  {
+    "id": 1973,
+    "bg": "beijin5",
+    "speaker": "旁白",
+    "text": "仙女棒燃尽后，周围再次被夜色包裹。但很快，更大的光亮驱散了黑暗。"
+  },
+  {
+    "id": 1974,
+    "bg": "beijin5",
+    "speaker": "长野原 宵宫",
+    "left_cg": "lihui1",
+    "text": "准备好了吗？旅行者。接下来，才是今晚真正的重头戏呢！",
+    "next": 198,
+    "voice": "xiaogong_1974"
+  },
+  {
+    "id": 1981,
+    "bg": "cg5",
+    "speaker": "{player}",
+    "text": "（随着烟花绽放，夜空中浮现出的不仅仅是普通的星雨，还有风龙废墟的轮廓与绝云间的剪影......）"
+  },
+  {
+    "id": 1982,
+    "bg": "cg5",
+    "speaker": "长野原 宵宫",
+    "text": "这些是你讲给我听过的，在异国他乡的旅行故事哦。",
+    "voice": "xiaogong_1982"
+  },
+  {
+    "id": 1983,
+    "bg": "cg5",
+    "speaker": "长野原 宵宫",
+    "text": "因为你说过，在蒙德的风和璃月的云里，曾经有你的足迹。所以我想把它们也变成烟花的形状。",
+    "voice": "xiaogong_1983"
+  },
+  {
+    "id": 1984,
+    "bg": "cg5",
+    "speaker": "{player}",
+    "text": "你竟然全都记得......"
+  },
+  {
+    "id": 1985,
+    "bg": "cg5",
+    "speaker": "长野原 宵宫",
+    "text": "当然啦！关于你的事情，我怎么会忘记呢？",
+    "next": 199,
+    "voice": "xiaogong_1985"
+  },
+  {
+    "id": 1991,
+    "bg": "cg7",
+    "speaker": "{player}",
+    "text": "我很喜欢这个礼物。谢谢你，宵宫。"
+  },
+  {
+    "id": 1992,
+    "bg": "cg7",
+    "speaker": "旁白",
+    "text": "听到你的道谢，她却没有像往常那样露出得意的笑容，只是轻轻地摇了摇头。"
+  },
+  {
+    "id": 1993,
+    "bg": "cg7",
+    "speaker": "长野原 宵宫",
+    "text": "比起谢意，其实......我更想知道......",
+    "voice": "xiaogong_1993"
+  },
+  {
+    "id": 1994,
+    "bg": "cg7",
+    "speaker": "旁白",
+    "text": "风吹动她的衣角。平时总是元气满满的少女，此刻却显得格外安静与小心翼翼。",
+    "next": 200
+  },
+  {
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "text": "绫华稳妥的安排和宵宫盛情的邀请，让我一时间心头一暖。",
+    "id": 2007,
+    "next": 2008
+  },
+  {
+    "bg": "beijin7",
+    "speaker": "宵宫",
+    "text": "客房我前几天才打扫过，现在就放着呢！你要是睡那里，晚上想吃点东西了也方便啊！",
+    "id": 2008,
+    "next": 2009,
+    "voice": "xiaogong_2008"
+  },
+  {
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "宵宫小姐的提议确实很周到...但我也是担心长野原此时正值旺季，人多眼杂，若是影响了旅行者静养...",
+    "id": 2009,
+    "next": 2010,
+    "voice": "linhua_2009"
+  },
+  {
+    "bg": "beijin7",
+    "speaker": "宵宫",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "别担心啦绫华，我会把声音压到最小的，绝对不吵人！",
+    "id": 2010,
+    "next": 2011,
+    "voice": "xiaogong_2010"
+  },
+  {
+    "bg": "beijin7",
+    "speaker": "神里绫华",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "（绫华稍微思索了一番，微微一笑）既然宵宫小姐连客房都早已备好...旅行者，您的意思是？",
+    "id": 2011,
+    "next": 2012,
+    "voice": "linhua_2011"
+  },
+  {
+    "bg": "beijin7",
+    "speaker": "{player}",
+    "left_cg": "lihui5",
+    "right_cg": "linghua1",
+    "text": "（她们都这般为我考虑，反倒让我有些难以抉择了。）",
+    "id": 2012,
+    "next": 15
+  },
+  {
+    "bg": "beijin3",
+    "speaker": "旁白",
+    "text": "夏夜的院落比白日里清冷许多，草丛中的虫鸣此起彼伏，风里带起淡淡的硝石香。",
+    "id": 2013,
+    "next": 2014
+  },
+  {
+    "bg": "beijin3",
+    "speaker": "{player}",
+    "text": "（微凉的空气让我原本有些发闷的内省平和了不少。）",
+    "id": 2014,
+    "next": 2015
+  },
+  {
+    "bg": "beijin3",
+    "speaker": "旁白",
+    "text": "顺着微弱的光源望去，暖黄色的灯火倒映在木纹纸门上，隐约勾勒出一个女孩埋头工作的侧影。",
+    "id": 2015,
+    "next": 2016
+  },
+  {
+    "bg": "beijin3",
+    "speaker": "{player}",
+    "text": "（那好像是伴随着轻声研磨和调配的声音...）",
+    "id": 2016,
+    "next": 2017
+  },
+  {
+    "bg": "beijin3",
+    "speaker": "旁白",
+    "text": "偶尔还能听到几句轻微的懊恼嘀咕，似乎是对某种新火药的配比不够满意。",
+    "id": 2017,
+    "next": 2018
+  },
+  {
+    "bg": "beijin3",
+    "speaker": "{player}",
+    "text": "（明明白天还在那么元气满满地招待我，这份毫无保留的热忱，倒是一点都没变啊...）",
+    "id": 2018,
+    "next": 33
+  }
+]
